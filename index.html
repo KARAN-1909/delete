@@ -1,0 +1,62 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Living ASCII Portrait</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="wallpaper" aria-label="Living ASCII Portrait Wallpaper"></canvas>
+
+  <audio id="bgm" src="song.mp3" loop preload="auto"></audio>
+
+  <script src="portrait-data.js"></script>
+  <script src="wallpaper.js"></script>
+
+  <script>
+    const audio = document.getElementById('bgm');
+    audio.volume = 0.7; // 0.0 to 1.0
+
+    function startMusic() {
+      audio.play().then(() => {
+        // Music started, remove the fallback listeners
+        ['click', 'touchstart', 'keydown'].forEach(evt =>
+          document.removeEventListener(evt, startMusic)
+        );
+      }).catch(() => {
+        // Blocked by the browser: wait for the first user interaction
+      });
+    }
+
+    // 1) Try to autoplay immediately
+    startMusic();
+
+    // 2) If blocked, start on first tap / click / key press
+    ['click', 'touchstart', 'keydown'].forEach(evt =>
+      document.addEventListener(evt, startMusic)
+    );
+  </script>
+</body>
+</html> -->
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Living ASCII Portrait</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="wallpaper" aria-label="Living ASCII Portrait Wallpaper"></canvas>
+  <audio id="bgm" src="music.mp3" loop preload="auto"></audio>
+  <script src="portrait-data.js"></script>
+  <script src="wallpaper.js"></script>
+  <script src="music.js"></script>
+</body>
+</html>
